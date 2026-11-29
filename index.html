@@ -71,8 +71,8 @@ nav button[aria-current=page]{background:var(--soft);color:var(--ac)}
 @media(min-width:900px){
 main{max-width:1040px;padding:24px}
 #lang{max-width:420px;margin-left:auto}
-#doktor.on{display:grid;grid-template-columns:420px 1fr;grid-template-rows:auto auto auto auto 1fr;column-gap:20px;align-items:start}
-#doktor>*{grid-column:2}#doktor>.hero{grid-column:1;grid-row:1/span 5}
+#doktor.on{display:grid;grid-template-columns:420px 1fr;grid-template-rows:auto auto auto auto auto 1fr;column-gap:20px;align-items:start}
+#doktor>*{grid-column:2}#doktor>.hero{grid-column:1;grid-row:1/span 6}
 #termin{max-width:640px;margin:auto}
 #offices{display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:0 20px;max-width:760px}
 }
@@ -160,7 +160,9 @@ function render(){
  // the download card is for the website only, not inside the app itself
  let dl=null;if(location.protocol!=="file:"&&!matchMedia("(display-mode: standalone)").matches){
   const a=el("a",t.apk,"btn ghost");a.href="https://github.com/mukhriddinduolingo-a11y/drsanjarbek87.github.io/releases/latest/download/dr-sanjarbek.apk";dl=card(h3("plus",t.app),a)}
- $("doktor").replaceChildren(...[hero,stats,card(h3("plus",t.serv),tags),d.tajriba.length&&card(h3("bag",t.exp),list(d.tajriba)),
+ const at=el("a","📍 "+t.map,"btn");at.href=D.ofis[0].map;at.target="_blank";at.rel="noopener";
+ const place=card(h3("pin",t.addr),el("p",d.ofis[0][1]||t.onmap,"mut"),at);
+ $("doktor").replaceChildren(...[hero,stats,place,card(h3("plus",t.serv),tags),d.tajriba.length&&card(h3("bag",t.exp),list(d.tajriba)),
   d.talim.length&&card(h3("cap",t.edu),list(d.talim)),card(h3("tel",t.contact),tg),dl].filter(Boolean));
  $("offices").replaceChildren(...D.ofis.map((o,i)=>{const[nom,manzil]=d.ofis[i],tb=el("table");
   [1,2,3,4,5,6,0].forEach(k=>{const r=el("tr");if(k===new Date().getDay())r.className="today";r.append(el("td",t.week[k]),el("td",o.soat[k]?o.soat[k].join(" – "):t.closed));tb.append(r)});
