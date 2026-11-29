@@ -1,0 +1,23 @@
+plugins { id "com.android.application" }
+android {
+    namespace "uz.sanjarbek.doctor"
+    compileSdk 34
+    defaultConfig {
+        applicationId "uz.sanjarbek.doctor"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    // the web page in the repository root is the single source of the app content
+    sourceSets { main { assets.srcDirs += ["$buildDir/web"] } }
+}
+def copyWeb = tasks.register("copyWeb", Copy) {
+    from(rootProject.file("../index.html"))
+    into("$buildDir/web")
+}
+preBuild.dependsOn copyWeb
