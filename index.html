@@ -4,6 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dr. Sanjarbek — revmatolog qabuli</title>
+<meta name="description" content="Revmatolog-terapevt Matyaqubov Sanjarbek Anvarjonovich qabuliga yozilish">
+<meta property="og:type" content="website"><meta property="og:url" content="https://mukhriddinduolingo-a11y.github.io/hunter1996.github.io/">
+<meta property="og:title" content="Dr. Sanjarbek — revmatolog qabuli">
+<meta property="og:description" content="Artrit, artroz, podagra, osteoporoz. Qabulga onlayn yozilish.">
+<meta property="og:image" content="https://mukhriddinduolingo-a11y.github.io/hunter1996.github.io/icon-512.png">
 <link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0e7c86"><link rel="icon" href="icon-192.png">
 <style>
 :root{--bg:#eef4f7;--card:#fff;--tx:#0f2233;--mut:#627789;--ac:#0e7c86;--ac2:#1e4fa3;--onac:#fff;--ln:#e0e9ef;--soft:#e3f3f4;--sh:0 8px 24px rgba(20,60,90,.09)}
@@ -63,6 +68,14 @@ nav button[aria-current=page]{background:var(--soft);color:var(--ac)}
 .hero h1{font-size:22px}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.tags span{background:var(--soft);color:var(--ac);border-radius:99px;padding:7px 13px;font-size:14px;font-weight:600}
 .chips button:disabled{opacity:.35;text-decoration:line-through;cursor:default;transform:none}
+@media(min-width:900px){
+main{max-width:1040px;padding:24px}
+#lang{max-width:420px;margin-left:auto}
+#doktor.on{display:grid;grid-template-columns:420px 1fr;grid-template-rows:auto auto auto auto 1fr;column-gap:20px;align-items:start}
+#doktor>*{grid-column:2}#doktor>.hero{grid-column:1;grid-row:1/span 5}
+#termin{max-width:640px;margin:auto}
+#offices{display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:0 20px;max-width:760px}
+}
 </style>
 </head>
 <body>
@@ -107,15 +120,15 @@ const D={
 };
 const T={
  uz:{title:"Dr. Sanjarbek — revmatolog qabuli",navDoc:"Doktor",navBook:"Termin",navLoc:"Manzillar",book:"Termin olish",s1:"1. Manzil",s2:"2. Kun",s3:"3. Vaqt",s4:"4. Ma'lumotingiz",name:"Ism familiya",phone:"Telefon",make:"So'rov tayyorlash",locTitle:"Manzillar va ish vaqti",
-  pill:"Haftaning 7 kuni, 08:00–20:00",days:"kun ochiq",locs:"manzil",mins:"daqiqa qabul",about:"Doktor haqida",exp:"Ish tajribasi",edu:"Ta'lim",serv:"Davolanadigan kasalliklar",topics:"kasallik yo'nalishi",soon:"Manzil tez orada qo'shiladi",contact:"Aloqa",closed:"Yopiq",map:"Xaritada ochish",here:"Shu yerga termin olish",
+  pill:"Haftaning 7 kuni, 08:00–20:00",days:"kun ochiq",locs:"manzil",mins:"daqiqa qabul",about:"Doktor haqida",exp:"Ish tajribasi",edu:"Ta'lim",serv:"Davolanadigan kasalliklar",app:"Android ilova",apk:"APK yuklab olish",topics:"kasallik yo'nalishi",soon:"Manzil tez orada qo'shiladi",contact:"Aloqa",closed:"Yopiq",map:"Xaritada ochish",here:"Shu yerga termin olish",
   pickDay:"Avval kunni tanlang",errSlot:"Kun va vaqtni tanlang.",errName:"Ism va telefon raqamini to'liq yozing.",req:"Termin so'rovi",addr:"Manzil",date:"Sana",who:"Ism",copy:"Nusxa olish",copied:"Nusxalandi",manual:"Matnni bosib turib nusxalang",send:"Telegram orqali yuborish",confirm:"Telegram ochilgach, xabarni yuboring. Termin doktor tasdiqlagandan keyin band bo'ladi.",demo:"Namuna: so'rov hech qayerga yuborilmadi. Doktorning raqami hali kiritilmagan.",
   week:["Yakshanba","Dushanba","Seshanba","Chorshanba","Payshanba","Juma","Shanba"],short:["Yak","Dus","Ses","Cho","Pay","Jum","Sha"]},
  ru:{title:"Д-р Санжарбек — приём ревматолога",navDoc:"Врач",navBook:"Запись",navLoc:"Адреса",book:"Записаться на приём",s1:"1. Адрес",s2:"2. День",s3:"3. Время",s4:"4. Ваши данные",name:"Имя и фамилия",phone:"Телефон",make:"Подготовить заявку",locTitle:"Адреса и часы работы",
-  pill:"7 дней в неделю, 08:00–20:00",days:"дней открыто",locs:"адреса",mins:"минут приём",about:"О враче",exp:"Опыт работы",edu:"Образование",serv:"С чем обращаться",topics:"направлений",soon:"Адрес скоро будет добавлен",contact:"Контакты",closed:"Закрыто",map:"Открыть на карте",here:"Записаться сюда",
+  pill:"7 дней в неделю, 08:00–20:00",days:"дней открыто",locs:"адреса",mins:"минут приём",about:"О враче",exp:"Опыт работы",edu:"Образование",serv:"С чем обращаться",app:"Приложение для Android",apk:"Скачать APK",topics:"направлений",soon:"Адрес скоро будет добавлен",contact:"Контакты",closed:"Закрыто",map:"Открыть на карте",here:"Записаться сюда",
   pickDay:"Сначала выберите день",errSlot:"Выберите день и время.",errName:"Укажите имя и полный номер телефона.",req:"Заявка на приём",addr:"Адрес",date:"Дата",who:"Имя",copy:"Скопировать",copied:"Скопировано",manual:"Нажмите и удерживайте текст",send:"Отправить через Telegram",confirm:"Отправьте сообщение в Telegram. Запись действует после подтверждения врача.",demo:"Пример: заявка никуда не отправлена. Номер врача ещё не указан.",
   week:["Воскресенье","Понедельник","Вторник","Среда","Четверг","Пятница","Суббота"],short:["Вс","Пн","Вт","Ср","Чт","Пт","Сб"]},
  en:{title:"Dr. Sanjarbek — rheumatology appointments",navDoc:"Doctor",navBook:"Booking",navLoc:"Locations",book:"Book an appointment",s1:"1. Location",s2:"2. Day",s3:"3. Time",s4:"4. Your details",name:"Full name",phone:"Phone",make:"Prepare request",locTitle:"Locations and hours",
-  pill:"7 days a week, 08:00–20:00",days:"days open",locs:"locations",mins:"min visit",about:"About the doctor",exp:"Experience",edu:"Education",serv:"Conditions treated",topics:"conditions",soon:"Address coming soon",contact:"Contact",closed:"Closed",map:"Open in maps",here:"Book at this location",
+  pill:"7 days a week, 08:00–20:00",days:"days open",locs:"locations",mins:"min visit",about:"About the doctor",exp:"Experience",edu:"Education",serv:"Conditions treated",app:"Android app",apk:"Download APK",topics:"conditions",soon:"Address coming soon",contact:"Contact",closed:"Closed",map:"Open in maps",here:"Book at this location",
   pickDay:"Choose a day first",errSlot:"Choose a day and time.",errName:"Enter your name and full phone number.",req:"Appointment request",addr:"Location",date:"Date",who:"Name",copy:"Copy",copied:"Copied",manual:"Press and hold the text to copy",send:"Send via Telegram",confirm:"Send the message in Telegram. The appointment is booked once the doctor confirms it.",demo:"Sample: the request was not sent anywhere. The doctor's number has not been added yet.",
   week:["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],short:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"]}
 };
@@ -144,8 +157,11 @@ function render(){
  const stats=el("div",null,"stats");[["7",t.days],[d.xizmat.length,t.topics],[D.qadam,t.mins]].forEach(([n,x])=>{const c=el("div");c.append(el("b",n),x);stats.append(c)});
  const tags=el("div",null,"tags");d.xizmat.forEach(x=>tags.append(el("span",x)));
  const tg=el("a","Telegram: @"+D.telegram,"btn");tg.href="https://t.me/"+D.telegram;tg.target="_blank";tg.rel="noopener";
+ // the download card is for the website only, not inside the app itself
+ let dl=null;if(location.protocol!=="file:"&&!matchMedia("(display-mode: standalone)").matches){
+  const a=el("a",t.apk,"btn ghost");a.href="https://github.com/mukhriddinduolingo-a11y/hunter1996.github.io/releases/latest/download/dr-sanjarbek.apk";dl=card(h3("plus",t.app),a)}
  $("doktor").replaceChildren(...[hero,stats,card(h3("plus",t.serv),tags),d.tajriba.length&&card(h3("bag",t.exp),list(d.tajriba)),
-  d.talim.length&&card(h3("cap",t.edu),list(d.talim)),card(h3("tel",t.contact),tg)].filter(Boolean));
+  d.talim.length&&card(h3("cap",t.edu),list(d.talim)),card(h3("tel",t.contact),tg),dl].filter(Boolean));
  $("offices").replaceChildren(...D.ofis.map((o,i)=>{const[nom,manzil]=d.ofis[i],tb=el("table");
   [1,2,3,4,5,6,0].forEach(k=>{const r=el("tr");if(k===new Date().getDay())r.className="today";r.append(el("td",t.week[k]),el("td",o.soat[k]?o.soat[k].join(" – "):t.closed));tb.append(r)});
   const m=el("a",t.map,"btn ghost");m.href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(manzil);m.target="_blank";m.rel="noopener";
