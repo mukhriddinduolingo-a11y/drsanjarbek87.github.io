@@ -110,7 +110,7 @@ const PHOTO="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwMDAgQD
 const D={
  telegram:"dr_medic_87",
  qadam:30,      // bitta qabul, daqiqa
- ofis:[{soat:week}], // kunlar: 0=Yakshanba ... 6=Shanba. manzil bo'sh bo'lsa xarita chiqmaydi
+ ofis:[{soat:week,map:"https://maps.app.goo.gl/pNAsU2voa72eYoGbA"}], // kunlar: 0=Yakshanba ... 6=Shanba. manzil bo'sh bo'lsa xarita chiqmaydi
  uz:{ism:"Matyaqubov Sanjarbek Anvarjonovich",kasb:"Revmatolog-terapevt",tajriba:[],talim:[],
   xizmat:["Artrit","Artroz","Podagra","Osteoporoz","Gemorragik vaskulit","Bexterev kasalligi"],ofis:[["Qabul",""]]},
  ru:{ism:"Матякубов Санжарбек Анваржонович",kasb:"Ревматолог-терапевт",tajriba:[],talim:[],
@@ -120,15 +120,15 @@ const D={
 };
 const T={
  uz:{title:"Dr. Sanjarbek — revmatolog qabuli",navDoc:"Doktor",navBook:"Termin",navLoc:"Manzillar",book:"Termin olish",s1:"1. Manzil",s2:"2. Kun",s3:"3. Vaqt",s4:"4. Ma'lumotingiz",name:"Ism familiya",phone:"Telefon",make:"So'rov tayyorlash",locTitle:"Manzillar va ish vaqti",
-  pill:"Haftaning 7 kuni, 08:00–20:00",days:"kun ochiq",locs:"manzil",mins:"daqiqa qabul",about:"Doktor haqida",exp:"Ish tajribasi",edu:"Ta'lim",serv:"Davolanadigan kasalliklar",app:"Android ilova",apk:"APK yuklab olish",topics:"kasallik yo'nalishi",soon:"Manzil tez orada qo'shiladi",contact:"Aloqa",closed:"Yopiq",map:"Xaritada ochish",here:"Shu yerga termin olish",
+  pill:"Haftaning 7 kuni, 08:00–20:00",days:"kun ochiq",locs:"manzil",mins:"daqiqa qabul",about:"Doktor haqida",exp:"Ish tajribasi",edu:"Ta'lim",serv:"Davolanadigan kasalliklar",app:"Android ilova",apk:"APK yuklab olish",topics:"kasallik yo'nalishi",soon:"Manzil tez orada qo'shiladi",onmap:"Manzil xaritada ko'rsatilgan",contact:"Aloqa",closed:"Yopiq",map:"Xaritada ochish",here:"Shu yerga termin olish",
   pickDay:"Avval kunni tanlang",errSlot:"Kun va vaqtni tanlang.",errName:"Ism va telefon raqamini to'liq yozing.",req:"Termin so'rovi",addr:"Manzil",date:"Sana",who:"Ism",copy:"Nusxa olish",copied:"Nusxalandi",manual:"Matnni bosib turib nusxalang",send:"Telegram orqali yuborish",confirm:"Telegram ochilgach, xabarni yuboring. Termin doktor tasdiqlagandan keyin band bo'ladi.",demo:"Namuna: so'rov hech qayerga yuborilmadi. Doktorning raqami hali kiritilmagan.",
   week:["Yakshanba","Dushanba","Seshanba","Chorshanba","Payshanba","Juma","Shanba"],short:["Yak","Dus","Ses","Cho","Pay","Jum","Sha"]},
  ru:{title:"Д-р Санжарбек — приём ревматолога",navDoc:"Врач",navBook:"Запись",navLoc:"Адреса",book:"Записаться на приём",s1:"1. Адрес",s2:"2. День",s3:"3. Время",s4:"4. Ваши данные",name:"Имя и фамилия",phone:"Телефон",make:"Подготовить заявку",locTitle:"Адреса и часы работы",
-  pill:"7 дней в неделю, 08:00–20:00",days:"дней открыто",locs:"адреса",mins:"минут приём",about:"О враче",exp:"Опыт работы",edu:"Образование",serv:"С чем обращаться",app:"Приложение для Android",apk:"Скачать APK",topics:"направлений",soon:"Адрес скоро будет добавлен",contact:"Контакты",closed:"Закрыто",map:"Открыть на карте",here:"Записаться сюда",
+  pill:"7 дней в неделю, 08:00–20:00",days:"дней открыто",locs:"адреса",mins:"минут приём",about:"О враче",exp:"Опыт работы",edu:"Образование",serv:"С чем обращаться",app:"Приложение для Android",apk:"Скачать APK",topics:"направлений",soon:"Адрес скоро будет добавлен",onmap:"Адрес отмечен на карте",contact:"Контакты",closed:"Закрыто",map:"Открыть на карте",here:"Записаться сюда",
   pickDay:"Сначала выберите день",errSlot:"Выберите день и время.",errName:"Укажите имя и полный номер телефона.",req:"Заявка на приём",addr:"Адрес",date:"Дата",who:"Имя",copy:"Скопировать",copied:"Скопировано",manual:"Нажмите и удерживайте текст",send:"Отправить через Telegram",confirm:"Отправьте сообщение в Telegram. Запись действует после подтверждения врача.",demo:"Пример: заявка никуда не отправлена. Номер врача ещё не указан.",
   week:["Воскресенье","Понедельник","Вторник","Среда","Четверг","Пятница","Суббота"],short:["Вс","Пн","Вт","Ср","Чт","Пт","Сб"]},
  en:{title:"Dr. Sanjarbek — rheumatology appointments",navDoc:"Doctor",navBook:"Booking",navLoc:"Locations",book:"Book an appointment",s1:"1. Location",s2:"2. Day",s3:"3. Time",s4:"4. Your details",name:"Full name",phone:"Phone",make:"Prepare request",locTitle:"Locations and hours",
-  pill:"7 days a week, 08:00–20:00",days:"days open",locs:"locations",mins:"min visit",about:"About the doctor",exp:"Experience",edu:"Education",serv:"Conditions treated",app:"Android app",apk:"Download APK",topics:"conditions",soon:"Address coming soon",contact:"Contact",closed:"Closed",map:"Open in maps",here:"Book at this location",
+  pill:"7 days a week, 08:00–20:00",days:"days open",locs:"locations",mins:"min visit",about:"About the doctor",exp:"Experience",edu:"Education",serv:"Conditions treated",app:"Android app",apk:"Download APK",topics:"conditions",soon:"Address coming soon",onmap:"See the location on the map",contact:"Contact",closed:"Closed",map:"Open in maps",here:"Book at this location",
   pickDay:"Choose a day first",errSlot:"Choose a day and time.",errName:"Enter your name and full phone number.",req:"Appointment request",addr:"Location",date:"Date",who:"Name",copy:"Copy",copied:"Copied",manual:"Press and hold the text to copy",send:"Send via Telegram",confirm:"Send the message in Telegram. The appointment is booked once the doctor confirms it.",demo:"Sample: the request was not sent anywhere. The doctor's number has not been added yet.",
   week:["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],short:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"]}
 };
@@ -164,9 +164,9 @@ function render(){
   d.talim.length&&card(h3("cap",t.edu),list(d.talim)),card(h3("tel",t.contact),tg),dl].filter(Boolean));
  $("offices").replaceChildren(...D.ofis.map((o,i)=>{const[nom,manzil]=d.ofis[i],tb=el("table");
   [1,2,3,4,5,6,0].forEach(k=>{const r=el("tr");if(k===new Date().getDay())r.className="today";r.append(el("td",t.week[k]),el("td",o.soat[k]?o.soat[k].join(" – "):t.closed));tb.append(r)});
-  const m=el("a",t.map,"btn ghost");m.href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(manzil);m.target="_blank";m.rel="noopener";
+  const m=el("a",t.map,"btn ghost");m.href=o.map||"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(manzil);m.target="_blank";m.rel="noopener";
   const b=el("button",t.here);b.onclick=()=>{S.o=i;S.d=S.t=null;$("result").replaceChildren();draw();show("termin")};
-  return card(...[h3("pin",nom),el("p",manzil||t.soon,"mut"),tb,manzil&&m,b].filter(Boolean))}));
+  return card(...[h3("pin",nom),el("p",manzil||(o.map?t.onmap:t.soon),"mut"),m.href&&(o.map||manzil)?m:null,tb,b].filter(Boolean))}));
  $("err").textContent="";$("result").replaceChildren();draw();
 }
 
